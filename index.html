@@ -28,6 +28,6 @@ const q=[
 الهادئ","الهندي","الأطلسي"],"ما هو أكبر محيط؟"]];
 let i=0,s=0,g=document.getElementById("game");
 function start(){i=0;s=0;show()}function show(){if(i>=q.length){g.innerHTML
-g.innerHTML="<h3>السؤال "+(i+1)+" / 5</h3><h2>"+q[i][2]+"</h2>"+q[i][1].map((a,n)=>"<button onclick='ans("+n+")'>"+a+"</button>").join("")}
-function ans(n){if(n==3-q[i][0])s++;i++;show()}
+g.innerHTML="<h3>السؤال "+(i+1)+" / 5</h3><h2>"+q[i][0]+"</h2>"+q[i][2].map((a,n)=>"<button onclick='ans("+n+")'>"+a+"</button>").join("")}
+function ans(n){if(n== q[i][1])s++;i++;show()}
 </script></body></html>
