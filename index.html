@@ -25,4 +25,9 @@ const q=[
 ["كم عدد أيام السنة؟",["360","365","366","355"],1],
 ["ما هو أكبر كوكب؟",["الأرض","المريخ","المشتري","زحل"],2],
 ["كم يساوي 7 × 8؟",["54","56","64","48"],1],
-
+الهادئ","الهندي","الأطلسي"],"ما هو أكبر محيط؟"]];
+let i=0,s=0,g=document.getElementById("game");
+function start(){i=0;s=0;show()}function show(){if(i>=q.length){g.innerHTML
+g.innerHTML="<h3>السؤال "+(i+1)+" / 5</h3><h2>"+q[i][2]+"</h2>"+q[i][1].map((a,n)=>"<button onclick='ans("+n+")'>"+a+"</button>").join("")}
+function ans(n){if(n==3-q[i][0])s++;i++;show()}
+</script></body></html>
